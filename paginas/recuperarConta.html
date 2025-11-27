@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <title>Recuperar Conta</title>
+  <link rel="stylesheet" href="style/recuperarConta.css">
+</head>
+<body>
+  <div class="recuperar-container">
+    <h2>Sua conta está desativada</h2>
+    <p>Deseja reativá-la para voltar a usar o Gym Warriors?</p>
+    <button id="reativarBtn">Reativar conta</button>
+    <button onclick="window.location.href='login.html'">Voltar</button>
+  </div>
+
+  
+  <!-- 🔐 Modal Confirmar Senha -->
+<div id="modalSenha" class="modal-alert" style="display:none;">
+  <div class="modal-content">
+    <h3>Confirme sua senha</h3>
+    <input 
+      type="password" 
+      id="inputSenha" 
+      placeholder="Digite sua senha..." 
+      required
+    />
+    <p id="mensagemModal" class="msg-modal"></p>
+    <div class="btns">
+      <button id="confirmSenhaBtn">Confirmar</button>
+      <button id="cancelSenhaBtn">Cancelar</button>
+    </div>
+  </div>
+</div>
+
+  <!-- Firebase (modo compat v9) -->
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+
+  <script src="scripts/recuperarConta.js">
+   
+  </script>
+
+</body>
+</html>

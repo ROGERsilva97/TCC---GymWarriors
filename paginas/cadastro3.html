@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gym Warriors - cadastro</title>
+  <link rel="icon" type="image/png" href="../assets/logo.png">
+  <link rel="stylesheet" href="style/cadastro3.css">
+
+  <!-- Firebase compat -->
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+</head>
+
+<body>
+
+
+  <!-- Modal de Alerta -->
+  <div id="customAlert" class="modal-alert">
+    <div class="modal-content">
+      <p id="customAlertMessage"></p>
+      <button onclick="closeCustomAlert()">Confirmar</button>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="form-box">
+      <h2>Selecione os equipamentos que você tem acesso:</h2>
+      <div class="grid" id="equipamentosGrid"></div>
+
+      <button onclick="salvarEquipamentos()" style="margin-top: 15px;">Salvar Seleção</button>
+    </div>
+  </div>
+
+  <script src="scripts/cadastro3.js">
+  
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gym Warriors - Treinos</title>
+  <link rel="stylesheet" href="style/treinos.css">
+  <link rel="icon" type="image/png" href="../assets/logo.png">
+
+  <!-- Firebase -->
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+</head>
+
+<body>
+  
+  <!-- ✅ Modal de Alerta Estilizado -->
+  <div id="customAlert" class="modal-alert" style="display: none;">
+    <div class="modal-content">
+      <p id="customAlertMessage"></p>
+      <button onclick="closeCustomAlert()">Confirmar</button>
+    </div>
+  </div>
+
+  
+  <main class="container">
+    <h1>Treino do Dia</h1>
+    <h2 id="treinoDoDia">Carregando...</h2>
+    <button id="btnGerarIA" disabled>Gerar Treino com IA</button>
+    <button id="btnProximo" disabled>Próximo Treino</button>
+    <div id="exerciciosContainer"></div>
+  </main>
+
+  <nav class="tab-bar">
+    <a href="home.html" class="tab"><ion-icon name="home-outline"></ion-icon><span>Home</span></a>
+    <a href="treinos.html" class="tab active"><ion-icon name="barbell-outline"></ion-icon><span>Treinos</span></a>
+    <a href="progresso.html" class="tab"><ion-icon name="stats-chart-outline"></ion-icon><span>Progresso</span></a>
+    <a href="perfil.html" class="tab"><ion-icon name="person-outline"></ion-icon><span>Perfil</span></a>
+  </nav>
+
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+ 
+  <script src="scripts/treinos.js"></script>
+
+</body>
+</html>

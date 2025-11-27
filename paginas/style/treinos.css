@@ -1,0 +1,263 @@
+ /* ===========================================
+   ⚡ GYM WARRIORS - TREINOS
+   Estilo moderno e motivador
+=========================================== */
+
+:root {
+  --cor-fundo: #050505;
+  --cor-container: rgba(25, 25, 25, 0.85);
+  --cor-principal: #00ffcc;
+  --cor-secundaria: #00bfa6;
+  --cor-texto: #ffffff;
+  --cor-placeholder: #aaaaaa;
+  --cor-borda: rgba(255, 255, 255, 0.1);
+  --sombra: 0 0 20px rgba(0, 255, 204, 0.25);
+  --cor-destaque: #00f5d4;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* =========================
+   MODAL PERSONALIZADO
+========================= */
+.modal-alert {
+  position: fixed;
+  z-index: 9999;
+  inset: 0;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(5px);
+}
+
+.modal-content {
+  background-color: var(--cor-container);
+  padding: 25px;
+  border-radius: 15px;
+  text-align: center;
+  width: 90%;
+  max-width: 350px;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+  animation: slideIn 0.4s ease;
+}
+
+.modal-content p {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+  color: var(--cor-texto);
+}
+
+.modal-content button {
+  background: var(--cor-principal);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.modal-content button:hover {
+  background: #00d2cb;
+  transform: translateY(-2px);
+}
+
+/* ===========================================
+   🌌 FUNDO
+=========================================== */
+body {
+  min-height: 100vh;
+  background: radial-gradient(circle at 50% 30%, #1b9d94, #000);
+  color: var(--cor-texto);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: 80px; /* espaço para a barra inferior */
+}
+
+/* ===========================================
+   🧱 CONTAINER PRINCIPAL
+=========================================== */
+.container {
+  width: 95%;
+  max-width: 480px;
+  background: var(--cor-container);
+  backdrop-filter: blur(15px);
+  border-radius: 25px;
+  border: 1px solid var(--cor-borda);
+  padding: 2rem 1.5rem;
+  margin-top: 2rem;
+  box-shadow: var(--sombra);
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.container:hover {
+  transform: scale(1.02);
+  box-shadow: 0 0 30px rgba(0, 255, 204, 0.3);
+}
+
+/* ===========================================
+   🏋️‍♂️ TÍTULOS
+=========================================== */
+h1 {
+  font-size: 2rem;
+  color: var(--cor-principal);
+  margin-bottom: 0.5rem;
+  text-shadow: 0 0 10px rgba(0, 255, 204, 0.4);
+}
+
+h2 {
+  font-size: 1.1rem;
+  color: var(--cor-texto);
+  margin-bottom: 1.5rem;
+  font-weight: 400;
+}
+
+h3 {
+  font-size: 1rem;
+  color: var(--cor-principal);
+  margin-top: 1rem;
+  text-transform: uppercase;
+}
+
+/* ===========================================
+   🔘 BOTÃO PRÓXIMO TREINO
+=========================================== */
+button {
+  background: linear-gradient(90deg, var(--cor-principal), var(--cor-secundaria));
+  border: none;
+  border-radius: 12px;
+  padding: 12px 20px;
+  color: #000;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-bottom: 1rem;
+  box-shadow: var(--sombra);
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-3px) scale(1.03);
+  background: linear-gradient(90deg, var(--cor-secundaria), var(--cor-principal));
+  box-shadow: 0 0 25px rgba(0, 255, 204, 0.6);
+}
+
+/* ===========================================
+   📝 CONTAINER DE EXERCÍCIOS
+=========================================== */
+#exerciciosContainer {
+  margin-top: 1rem;
+  text-align: left;
+}
+
+#exerciciosContainer p {
+  background: rgba(0, 255, 204, 0.05);
+  padding: 8px 10px;
+  margin: 4px 0;
+  border-left: 4px solid var(--cor-principal);
+  border-radius: 6px;
+  font-size: 0.95rem;
+  color: var(--cor-texto);
+  transition: all 0.2s ease;
+}
+
+#exerciciosContainer p:hover {
+  background: rgba(0, 255, 204, 0.15);
+  transform: scale(1.02);
+}
+
+/* ===================================
+   ⚡ BARRA DE NAVEGAÇÃO INFERIOR
+=================================== */
+.tab-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: rgba(15, 15, 15, 0.9);
+  backdrop-filter: blur(12px);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 10px 0;
+  box-shadow: 0 -5px 15px rgba(0, 0, 0, 0.8);
+  z-index: 999;
+}
+
+.tab {
+  flex: 1;
+  text-align: center;
+  color: var(--cor-placeholder);
+  transition: all 0.3s ease;
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.tab ion-icon {
+  font-size: 1.8rem;
+  margin-bottom: 4px;
+  transition: all 0.3s ease;
+}
+
+/* Aba ativa com efeito “neon pulse” */
+.tab.active {
+  color: var(--cor-principal);
+  transform: translateY(-3px);
+  animation: pulse 1.5s infinite;
+}
+
+.tab.active ion-icon {
+  color: var(--cor-principal);
+  transform: scale(1.2);
+  filter: drop-shadow(0 0 6px var(--cor-principal));
+}
+
+@keyframes pulse {
+  0%, 100% { text-shadow: 0 0 5px var(--cor-principal); }
+  50% { text-shadow: 0 0 15px var(--cor-principal); }
+}
+
+/* Hover */
+.tab:hover {
+  color: var(--cor-destaque);
+  transform: translateY(-3px);
+}
+
+.tab:hover ion-icon {
+  color: var(--cor-destaque);
+  transform: scale(1.1);
+}
+
+
+/* ===========================================
+   📱 RESPONSIVIDADE
+=========================================== */
+@media (max-width: 500px) {
+  .container {
+    padding: 1.5rem 1rem;
+  }
+
+  h1 {
+    font-size: 1.7rem;
+  }
+
+  h2 {
+    font-size: 1rem;
+  }
+
+  #exerciciosContainer p {
+    font-size: 0.9rem;
+  }
+}
